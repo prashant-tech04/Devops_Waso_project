@@ -298,7 +298,6 @@ The commands help verify worker-node status, deployment availability, running po
 
 ![Kubernetes Pods](screenshots/08-kubernetes-pods.webp)
 
-![Kubernetes Service](screenshots/09-kubernetes-service.webp)
 
 ### 11. Application access through LoadBalancer DNS
 
