@@ -168,8 +168,6 @@ Created a GitHub repository to store the Waso Strategy Website source code and d
 
 The repository is used as the source for the Jenkins CI/CD pipeline.
 
-![GitHub Repository](screenshots/01-website-homepage.webp)
-
 ### 5. Dockerfile configuration
 
 Created a Dockerfile to package the static website into a Docker image.
@@ -281,7 +279,6 @@ spec:
       targetPort: 80
 ```
 
-![Kubernetes Deployment](screenshots/07-kubernetes-deployment.webp)
 
 ### 10. Kubernetes application verification
 
